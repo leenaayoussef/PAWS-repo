@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAWS</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="file.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+</head>
+<body>
+
+    <header id="up">
+        <div class="logo-container">
+            <img src="images/logo.png" alt="PAWS Logo" class="logo-img">
+            <div class="logo-text-wrapper">
+                <div class="logo-text">PAWS</div>
+                <p class="where">where comfort meets care</p>
+            </div>
+        </div>
+
+        <div class="center-paws">
+            <a href="audios/bark.mp3" target="sound_worker">
+                <img src="images/dog paw.png" alt="dog paw" class="dog-paw-image">
+            </a>
+            <a href="audios/meow.mp3" target="sound_worker">
+                <img src="images/cat paw.png" alt="cat paw" class="cat-paw-image">
+            </a>
+        </div>
+
+        <nav class="navbar navbar-expand-lg navbar-dark p-0">
+            <div class="container-fluid p-0">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <div class="navbar-custom"> 
+                        <a href="index.html" class="nav-link active" title="Home Page">
+                            <img src="images/home.png" alt="home" class="nav-icon">
+                            <span>Home</span>
+                        </a>
+                        
+                        <a href="store.html" class="nav-link" title="Store Page">
+                            <img src="images/store.png" alt="store" class="nav-icon">
+                            <span>Store</span>
+                        </a>
+                        
+                        <div class="dropdown-custom">
+                            <a href="#" class="nav-link">
+                                <img src="images/pet.png" alt="pet" class="nav-icon">
+                                <span>Pets ▾</span>
+                            </a> 
+                            <div class="dropdown-content">
+                                <a href="dogs.html">Dogs</a>
+                                <a href="cats.html">Cats</a>
+                            </div>
+                        </div>
+
+                        <a href="services.html" class="nav-link" title="Services Page">
+                            <img src="images/services.png" alt="services" class="nav-icon">
+                            <span>Services</span>
+                        </a>
+
+                        <a href="contactus.html" class="nav-link" title="About Us">
+                            <img src="images/support.png" alt="support" class="nav-icon">
+                            <span>About Us & Contact</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <iframe name="sound_worker" style="display:none;"></iframe>
+
+    <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active"><img src="images/slider 1.jpg" class="d-block w-100" alt="slider 1"></div>
+            <div class="carousel-item"><img src="images/slider 2.jpg" class="d-block w-100" alt="slider 2"></div>
+            <div class="carousel-item"><img src="images/slider 3.jpg" class="d-block w-100" alt="slider 3"></div>
+            <div class="carousel-item"><img src="images/slider 4.jpg" class="d-block w-100" alt="slider 4"></div>
+            <div class="carousel-item"><img src="images/slider 5.jpg" class="d-block w-100" alt="slider 5"></div>
+            <div class="carousel-item"><img src="images/slider 6.jpg" class="d-block w-100" alt="slider 6"></div>
+            <div class="carousel-item"><img src="images/slider 7.jpg" class="d-block w-100" alt="slider 7"></div>
+        </div>
+
+        <div class="custom-controls">
+            <button class="control-btn" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                <span>&#8592;</span>
+            </button>
+            
+            <div class="counter">
+                <span class="current">1</span> / <span class="total">7</span>
+            </div>
+
+            <button class="control-btn" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                <span>&#8594;</span>
+            </button>
+        </div>
+    </div>
+
+    <div class="quick-access-container">
+        <div class="access-item">
+            <a href="dogs.html">
+                <div class="circle-frame dog-frame">
+                    <img src="images/dog77.jpg" alt="Dogs"> 
+                </div>
+                <p style="font-family: 'Caveat', cursive;">Dog</p>
+            </a>
+        </div>
+
+        <div class="access-item">
+            <a href="cats.html">
+                <div class="circle-frame cat-frame">
+                    <img src="images/cat77.jpg" alt="Cats">
+                </div>
+                <p style="font-family: 'Caveat', cursive;">Cat</p>
+            </a>
+        </div>
+    </div>
+
+    <div class="store-grid-section">
+        <div class="store-grid">
+            <a href="store.html#food" class="grid-card large-card">
+                <img src="images/foods.png" alt="Foods">
+            </a>
+            <a href="store.html#litters" class="grid-card large-card">
+                <img src="images/litters.png" alt="Litters">
+            </a>
+            <a href="store.html#treats" class="grid-card small-card">
+                <img src="images/treats.png" alt="Treats">
+            </a>
+            <a href="store.html#toys" class="grid-card small-card">
+                <img src="images/toys.png" alt="Toys">
+            </a>
+            <a href="store.html#pharmacy" class="grid-card small-card">
+                <img src="images/pharmacy.png" alt="Pharmacy">
+            </a>
+        </div>
+    </div>
+
+    <button class="scroll" type="button"><a href="#up"><i class="fa-solid fa-arrow-up" style="color: #222e22;"></i></a></button>
+
+    <footer class="end">
+        <p>&copy; 2026 paws . All rights reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const myCarouselElement = document.getElementById('carouselExample');
+        const carousel = new bootstrap.Carousel(myCarouselElement, {
+            interval: 3000,
+            ride: 'carousel'
+        });
+
+        const currentSpan = document.querySelector('.counter .current');
+        const totalSpan = document.querySelector('.counter .total');
+        const items = document.querySelectorAll('.carousel-item');
+        
+        totalSpan.textContent = items.length;
+
+        myCarouselElement.addEventListener('slide.bs.carousel', function (event) {
+            currentSpan.textContent = event.to + 1;
+        });
+    </script>
+
+</body>
+</html>

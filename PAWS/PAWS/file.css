@@ -1,0 +1,391 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@700&display=swap');
+
+*{
+    scroll-behavior: smooth;
+}
+/* =========================================
+   1. General Styles 
+   ========================================= */
+body {
+    background-color: #f2e9e4;
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    color: #22223b;
+    overflow-x: hidden; 
+}
+
+/* =========================================
+   2. Header & Branding 
+   ========================================= */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #4A4E69;
+    border-bottom: 3px solid #c9ada7;
+    flex-wrap: wrap; 
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 0;
+}
+
+.logo-img {
+    width: 140px;
+    height: 120px;
+    object-fit: contain;
+    z-index: 10;
+    position: relative;
+    border-radius: 50%;
+}
+
+.logo-text-wrapper {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    padding-left: 10px;
+}
+
+.logo-text {
+    font-family: "Source Serif 4", serif;
+    font-size: 40px;
+    font-weight: bold;
+    color: #f2e9e4;
+    letter-spacing: 2px;
+    margin: 0;
+    line-height: 1.1;
+    animation: slideOut 1.5s ease-out forwards;
+}
+
+.where {
+    font-family: "Caveat", cursive;
+    font-size: 18px;
+    color: #c9ada7;
+    margin-top: 4px;
+    white-space: nowrap;
+    animation: slideOut 1.5s ease-out forwards;
+}
+
+@keyframes slideOut {
+    0% { transform: translateX(-105%); opacity: 0; }
+    100% { transform: translateX(0); opacity: 1; }
+}
+
+/* =========================================
+   3. Navigation Bar & Custom Links
+   ========================================= */
+.navbar-custom {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    font-family: "Caveat", cursive;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #f2e9e4 !important;
+    text-decoration: none;
+    font-size: 23px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    padding: 5px 0;
+}
+
+.nav-icon {
+    width: 24px;
+    height: 24px;
+    filter: brightness(0) invert(1);
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: #c9ada7 !important;
+}
+
+.nav-link.active {
+    border-bottom: 2px solid #c9ada7;
+}
+
+.nav-link:hover .nav-icon {
+    transform: scale(1.3);
+    filter: invert(88%) sepia(8%) saturate(546%) hue-rotate(325deg) brightness(88%) contrast(85%);
+}
+
+/* =========================================
+   4. Dropdown Menu 
+   ========================================= */
+.dropdown-custom {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #22223b;
+    min-width: 160px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+    border-radius: 8px;
+    z-index: 100;
+    top: 110%;
+}
+
+.dropdown-content a {
+    color: #f2e9e4;
+    padding: 12px 15px;
+    display: block;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    transition: background 0.3s;
+}
+
+.dropdown-content a:hover {
+    background-color: #9a8c98;
+    color: #22223b;
+}
+
+.dropdown-custom:hover .dropdown-content {
+    display: block;
+}
+
+/* =========================================
+   5. Center Paws & Interactions 
+   ========================================= */
+.center-paws {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    flex: 1;
+}
+
+.dog-paw-image, .cat-paw-image {
+    height: 80px;
+    width: auto;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.dog-paw-image:hover, .cat-paw-image:hover {
+    transform: rotate(-10deg) scale(1.1);
+}
+
+/* =========================================
+   6. Carousel Slider 
+   ========================================= */
+#carouselExample {
+    position: relative;
+    overflow: hidden;
+}
+
+.carousel-item img {
+    height: 800px;
+    width: 100%; 
+    object-fit: cover; 
+}
+
+.custom-controls {
+    position: absolute;
+    bottom: 30px;
+    right: 30px;
+    background-color: rgba(74, 78, 105, 0.9);
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 10px 25px;
+    border-radius: 50px;
+    z-index: 10;
+    border: 1px solid rgba(201, 173, 167, 0.3);
+}
+
+.control-btn {
+    background: none;
+    border: none;
+    color: #f2e9e4;
+    font-size: 22px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.control-btn:hover {
+    color: #c9ada7;
+    transform: scale(1.2);
+}
+
+.counter {
+    color: #f2e9e4;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* =========================================
+   7. Quick Access (Circles) 
+   ========================================= */
+.quick-access-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    padding: 60px 0;
+}
+
+.access-item a {
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.3s ease;
+}
+
+.access-item:hover a {
+    transform: translateY(-10px);
+}
+
+.circle-frame {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    border: 12px solid #4A4E69;
+    overflow: hidden;
+    background-color: #c9ada7;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.circle-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.access-item p {
+    margin-top: 20px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #22223b;
+}
+
+/* =========================================
+   8. Store Grid Section 
+   ========================================= */
+.store-grid-section {
+    max-width: 1200px;
+    margin: 20px auto 60px;
+    padding: 0 20px;
+}
+
+.store-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-gap: 15px;
+}
+
+.grid-card {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    display: block;
+}
+
+.grid-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    transition: transform 0.5s ease;
+}
+
+.grid-card:hover img {
+    transform: scale(1.1);
+}
+
+.large-card { grid-column: span 3; height: 553px; }
+.small-card { grid-column: span 2; height: 370px; }
+
+/* =========================================
+   9. Scroll to Top Button 
+   ========================================= */
+.scroll{
+    position: sticky;
+    bottom: 0;
+    color: #22223b;
+    bottom: 30px;
+    right: 30px;
+    background-color: #9a8c98;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: none;
+    bottom: 20px;
+    z-index: 999;
+    right: 10px;
+    padding: 10px;
+
+}
+
+/* =========================================
+   10. Responsive (Mobile) 
+   ========================================= */
+@media (max-width: 991px) {
+    header {
+        padding: 10px 15px;
+        justify-content: space-between;
+    }
+
+    .logo-img { width: 100px; height: auto; }
+
+    .logo-text { font-size: 28px; }
+
+    .center-paws { gap: 10px; flex: 0 1 auto; }
+
+    .dog-paw-image, .cat-paw-image { height: 50px; }
+
+    .carousel-item img { height: 400px; }
+
+    .navbar-custom {
+        flex-direction: column;
+        background-color: #4A4E69;
+        width: 100%;
+        padding: 20px;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .quick-access-container {
+        flex-direction: column;
+        gap: 40px;
+    }
+}
+
+/* =========================================
+   11. Footer 
+   ========================================= */
+.end {
+    text-align: center;
+    padding: 20px;
+    background-color: #f1f1f1;
+    border-top: 2px solid #e7e7e7;
+    font-family: 'Gill Sans', sans-serif;
+}
+.scroll{
+    position: sticky;
+    bottom: 0;
+    color: #22223b;
+    bottom: 30px;
+    right: 30px;
+    background-color: #9a8c98;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: none;
+    bottom: 20px;
+    z-index: 999;
+    right: 10px;
+    padding: 10px;
+
+    
+}
